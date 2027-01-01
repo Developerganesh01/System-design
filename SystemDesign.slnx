@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/csharp-practice/">
+    <Project Path="csharp-practice/CSharpPractice.csproj" />
+  </Folder>
+  <Folder Name="/lld/" />
+  <Folder Name="/lld/01-parking-lot/">
+    <Project Path="lld/01-parking-lot/ParkingLot.csproj" />
+  </Folder>
+</Solution>
