@@ -1,2 +1,3 @@
 ﻿//we are inside Main method
-ThreadStartDemo.Run();
+
+ThreadJoinDemo.Run();
