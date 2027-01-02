@@ -1,3 +1,3 @@
-﻿//we are inside Main method
+﻿//we are inside Main 
 
-ThreadJoinDemo.Run();
+Test.Run();

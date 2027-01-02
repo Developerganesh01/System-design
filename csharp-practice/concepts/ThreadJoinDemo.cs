@@ -67,4 +67,8 @@ public static class ThreadJoinDemo
   Worker thread execution finished
   Main thread finished
   */
+
+  /*
+  Note: main thread waits until all foreground threads finish their execution
+  */
 }
